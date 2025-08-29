@@ -1,0 +1,111 @@
+@font-face {
+    font-family: praia;
+    src: url(BravenRegular.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  background-color: #fff;
+  color: #333;
+  background-size: cover;
+}
+
+.banner {
+  background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ1150MuYp56BkKsFlU3zelzCaaEasTwYiQ4IfT4GwcOQcLDXBMAy5uD5egp8A6liUGsw&usqp=CAU) no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 10px;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 3em;
+}
+
+.overlay p {
+  font-size: 1.5em;
+  margin: 15px 0;
+}
+
+.botao {
+  background-color: #a0f5f5;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background-color: #81c6fe;
+}
+
+main {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 70px;
+  font-family: praia;
+  color: #71d8eb;
+}
+
+.produtos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.produto {
+  width: 30%;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.produto:hover {
+  transform: translateY(-5px);
+}
+
+.produto img {
+  width: 100%;
+  height: auto;
+}
+
+.produto h3 {
+  margin: 10px 0 5px;
+}
+
+.produto p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+footer {
+  background-color: #eee;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #555;
+}
